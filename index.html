@@ -19,25 +19,25 @@ main{padding:33px 0 44px}.intro{display:flex;align-items:end;justify-content:spa
 <body>
 <header class="site-header"><div class="shell nav"><div class="wordmark">RoofLoop<span>NYC</span></div><div class="actions"><button class="button" id="reset" type="button">Reset example</button><button class="button primary" id="print" type="button">Print board brief</button></div></div></header>
 <main class="shell">
-  <div class="intro"><div><p class="kicker">Roof replacement screening</p><h1>What can this roof do?</h1><p id="caseLabel">Brooklyn co-op � illustrative roof from the master plan</p></div></div>
+  <div class="intro"><div><p class="kicker">Roof replacement screening</p><h1>What can this roof do?</h1><p id="caseLabel">Brooklyn co-op · illustrative roof from the master plan</p></div></div>
   <div class="dashboard">
     <section class="panel controls" aria-labelledby="inputs-title">
       <h2 id="inputs-title">Roof inputs</h2>
       <form id="inputs">
         <label class="field">Site or scenario name<input id="name" maxlength="85" value="Brooklyn co-op" required></label>
-        <div class="two"><label class="field">Gross roof (ft�)<input id="area" type="number" min="100" max="1000000" value="6000" required></label><label class="field">Usable roof (%)<input id="usable" type="number" min="10" max="100" value="70" required></label></div>
+        <div class="two"><label class="field">Gross roof (ft²)<input id="area" type="number" min="100" max="1000000" value="6000" required></label><label class="field">Usable roof (%)<input id="usable" type="number" min="10" max="100" value="70" required></label></div>
         <label class="field">Rain event (in)<input id="rain" type="number" min="0" max="20" step="0.05" value="1.25" required></label>
         <label class="field">Roof concept<select id="option"><option value="solar">Solar only</option><option value="hybrid">Solar + green roof</option><option value="eco" selected>ECO greenhouse</option></select></label>
         <details><summary>Water and harvest</summary><div>
           <label class="field">Cistern capacity (gal)<input id="tank" type="number" min="0" max="2000000" value="3300" required></label>
           <label class="field">Cistern full before storm (%)<input id="fullness" type="number" min="0" max="100" value="0" required></label>
           <label class="field">Green roof available retention (in)<input id="greenDepth" type="number" min="0" max="10" step="0.05" value="0.35" required></label>
-          <label class="field">Greenhouse yield (lb/ft� per year)<input id="yield" type="number" min="0" max="30" step="0.1" value="5" required></label>
+          <label class="field">Greenhouse yield (lb/ft² per year)<input id="yield" type="number" min="0" max="30" step="0.1" value="5" required></label>
         </div></details>
         <details><summary>Electricity and operating cost</summary><div>
           <label class="field">On-site share of net solar (%)<input id="selfUse" type="number" min="0" max="100" value="75" required></label>
           <label class="field">Avoided electricity rate ($/kWh)<input id="rate" type="number" min="0" max="2" step="0.01" value="0.30" required></label>
-          <label class="field">Greenhouse electric use (kWh/ft� per year)<input id="greenEnergy" type="number" min="0" max="500" step="0.5" value="6" required></label>
+          <label class="field">Greenhouse electric use (kWh/ft² per year)<input id="greenEnergy" type="number" min="0" max="500" step="0.5" value="6" required></label>
           <label class="field">ECO maintenance and labor ($/yr)<input id="ecoOps" type="number" min="0" max="2000000" value="12000" required></label>
         </div></details>
         <details open><summary>Battery scenario</summary><div>
@@ -62,7 +62,7 @@ main{padding:33px 0 44px}.intro{display:flex;align-items:end;justify-content:spa
   </div>
   <div class="after">
     <section class="panel"><h2>Eligibility and next steps</h2><ul><li>Confirm whether this is a full roof deck or assembly replacement. Verify the sustainable roofing zone and roof access with a design professional.</li><li id="grant"></li><li>Verify solar tax abatement eligibility, utility tariffs and battery approval. All scenarios use $0 in awards and export revenue.</li><li>Measure the usable roof, confirm structural capacity, and request vendor quotes and electricity bills before a board vote.</li></ul></section>
-    <section class="panel sources"><h2>Model assumptions</h2><p class="small" id="method"></p><p class="small">Illustrative installed costs are $3.30/W for conventional PV, $35/ft� for a green roof, $210/ft� for the greenhouse and its structural allowance, $3.50/gal for the cistern, and $1,000/kWh for storage. Annual maintenance defaults are $2,000 for solar and $4,000 for the hybrid.</p><p class="small"><a href="https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page">NYC roofing rules</a> � <a href="https://www.nyc.gov/site/dep/water/green-infrastructure-grant-program.page">DEP grant</a> � <a href="https://www.nyc.gov/site/finance/property/landlords-solar-roof.page">Solar abatement</a> � <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts model</a></p></section>
+    <section class="panel sources"><h2>Model assumptions</h2><p class="small" id="method"></p><p class="small">Illustrative installed costs are $3.30/W for conventional PV, $35/ft² for a green roof, $210/ft² for the greenhouse and its structural allowance, $3.50/gal for the cistern, and $1,000/kWh for storage. Annual maintenance defaults are $2,000 for solar and $4,000 for the hybrid.</p><p class="small"><a href="https://www.nyc.gov/site/buildings/codes/ll92-solar-green-roofs.page">NYC roofing rules</a> · <a href="https://www.nyc.gov/site/dep/water/green-infrastructure-grant-program.page">DEP grant</a> · <a href="https://www.nyc.gov/site/finance/property/landlords-solar-roof.page">Solar abatement</a> · <a href="https://developer.nlr.gov/docs/solar/pvwatts/v8/">PVWatts model</a></p></section>
   </div>
   <section class="panel print-only"><h2>Assumptions and follow-up</h2><p id="printInputs"></p><p id="printNote"></p><p>Verify the roofing work scope, structural capacity, tariff, usable area and quotes before design or procurement. Source references include NYC DOB LL92/94, NYC DEP Green Infrastructure Grant Program and NYC DOF SEGS.</p></section>
 </main>
@@ -111,7 +111,7 @@ function readInputs() {
 function renderRoof(input, result) {
   const sections = [['pv','PV panels',result.panel], ['grow','PV greenhouse',result.greenhouse], ['green','Green roof',result.green], ['reserved','Reserved',input.area - result.usable]].filter((item) => item[2] > 0);
   byId('roof').innerHTML = sections.map(([kind, label, area]) => `<div class="roof-piece" data-kind="${kind}" style="width:${area / input.area * 100}%"><span>${label}</span></div>`).join('');
-  byId('legend').textContent = sections.map(([, label, area]) => `${label} ${number(area)} ft�`).join(' � ');
+  byId('legend').textContent = sections.map(([, label, area]) => `${label} ${number(area)} ft²`).join(' · ');
 }
 
 function renderMetrics(input, result) {
@@ -142,7 +142,7 @@ function renderComparison(input, selected) {
   byId('head').innerHTML = `<tr><th scope="col">Metric</th>${keys.map((key, i) => `<th scope="col"${classFor(i)}>${options[key]}</th>`).join('')}</tr>`;
   byId('results').innerHTML = rows.map(([label, format]) => `<tr><th scope="row">${label}</th>${results.map((r, i) => `<td${classFor(i)}>${format(r)}</td>`).join('')}</tr>`).join('');
   const hybrid = results[keys.indexOf('hybrid')];
-  byId('grant').textContent = `Hybrid: ${number(hybrid.green)} ft� of proposed green roof. ${hybrid.green >= 3500 ? 'Meets the area threshold only.' : 'Below DEP's 3,500 ft� green roof threshold.'} The grant also has soil depth, cost and project requirements.`;
+  byId('grant').textContent = `Hybrid: ${number(hybrid.green)} ft² of proposed green roof. ${hybrid.green >= 3500 ? 'Meets the area threshold only.' : 'Below DEP’s 3,500 ft² green roof threshold.'} The grant also has soil depth, cost and project requirements.`;
 }
 
 function update() {
@@ -156,14 +156,14 @@ function update() {
   const selected = byId('option').value;
   const result = model(input, selected);
   const name = byId('name').value.trim();
-  byId('caseLabel').textContent = `${name} � ${number(input.area)} ft� gross roof � illustrative inputs`;
+  byId('caseLabel').textContent = `${name} · ${number(input.area)} ft² gross roof · illustrative inputs`;
   byId('conceptTitle').textContent = options[selected];
   renderRoof(input, result);
   renderMetrics(input, result);
   renderComparison(input, selected);
   const water = result.potential ? `About ${number(result.potential)} gal/yr could reach the cistern before tank overflow and drawdown, using a 49.52 in Central Park climate normal.` : 'Event storage reflects the selected roof allocation.';
   byId('method').textContent = `${water} Solar uses ${number(solarYield)} kWh/kW-yr as a screening assumption. Annual net solar subtracts modeled greenhouse electric use. Battery output assumes an 80% usable energy window and 95% delivery efficiency.`;
-  byId('printInputs').textContent = `${options[selected]}. Usable area ${number(result.usable)} ft�. Rain ${decimal(input.rain)} in. Cistern ${number(input.tank)} gal at ${input.fullness}% initial fullness. On-site share ${input.selfUse}%. Electricity rate $${input.rate.toFixed(2)}/kWh. ECO operating cost ${dollars(input.ecoOps)}/yr. ${input.battery ? `Battery ${number(input.capacity)} kWh, inverter ${number(input.inverter)} kW, event ${decimal(input.hours)} hours.` : 'Battery off.'}`;
+  byId('printInputs').textContent = `${options[selected]}. Usable area ${number(result.usable)} ft². Rain ${decimal(input.rain)} in. Cistern ${number(input.tank)} gal at ${input.fullness}% initial fullness. On-site share ${input.selfUse}%. Electricity rate $${input.rate.toFixed(2)}/kWh. ECO operating cost ${dollars(input.ecoOps)}/yr. ${input.battery ? `Battery ${number(input.capacity)} kWh, inverter ${number(input.inverter)} kW, event ${decimal(input.hours)} hours.` : 'Battery off.'}`;
   byId('printNote').textContent = `${water} Capital and operating costs are illustrative. Awards and export revenue are excluded. ${byId('grant').textContent}`;
 }
 
